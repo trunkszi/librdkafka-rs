@@ -1421,7 +1421,7 @@ dependencies = [
 [[package]]
 name = "uarch"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#be6ddf32147aa2d82eaea36e70aad94c038ba9d5"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "uarch-arch",
  "uarch-core",
@@ -1433,7 +1433,7 @@ dependencies = [
 [[package]]
 name = "uarch-arch"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#be6ddf32147aa2d82eaea36e70aad94c038ba9d5"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "uarch-core",
  "uarch-tiers",
@@ -1442,7 +1442,7 @@ dependencies = [
 [[package]]
 name = "uarch-core"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#be6ddf32147aa2d82eaea36e70aad94c038ba9d5"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "thiserror",
 ]
@@ -1450,7 +1450,7 @@ dependencies = [
 [[package]]
 name = "uarch-detect"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#be6ddf32147aa2d82eaea36e70aad94c038ba9d5"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "thiserror",
  "uarch-arch",
@@ -1460,7 +1460,7 @@ dependencies = [
 [[package]]
 name = "uarch-macros"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#be6ddf32147aa2d82eaea36e70aad94c038ba9d5"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1471,7 +1471,7 @@ dependencies = [
 [[package]]
 name = "uarch-tiers"
 version = "0.1.0"
-source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#be6ddf32147aa2d82eaea36e70aad94c038ba9d5"
+source = "git+https://github.com/trunkszi/uarch-rs.git?branch=main#68cf8b431c2cca2a3be2ae2092fdd25344978644"
 
 [[package]]
 name = "unicode-ident"
@@ -1738,18 +1738,18 @@ dependencies = [
 
 [[package]]
 name = "zerocopy"
-version = "0.8.63"
+version = "0.8.66"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e5fe1f8f1b06191a00962174c61aa5005e0bb391a6d80d07e24d115c01a92ed8"
+checksum = "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a"
 dependencies = [
  "zerocopy-derive",
 ]
 
 [[package]]
 name = "zerocopy-derive"
-version = "0.8.63"
+version = "0.8.66"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "863ad3ac83293fb4d740aedbfdc9240dd8d1a50c1099acd76ce80ce7c7230c7f"
+checksum = "f89bca3b96ceb3cfcb4572790402f977442270d252b9a8504ebc258760c55f94"
 dependencies = [
  "proc-macro2",
  "quote",
